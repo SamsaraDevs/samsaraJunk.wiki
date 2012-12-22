@@ -10,4 +10,8 @@ http://dl.dropbox.com/u/11402471/samsara_dukesprites.wad
 This replaces several of the weapon sprites and sounds B.J. Blazkowicz uses with the Jaguar counterparts.<br>
 http://dl.dropbox.com/u/11402471/samsara_macwolfsprites_v2.wad
 
+### Corridor 7 character - Bouncy ###
+This adds an extra character class, the Space SEAL from Corridor 7. For the ZDoom 0.27b version.<br>
+http://files.drdteam.org/index.php/files/get/z-LYkEvJoQ/samsara-c7-modified.pk3
+
 _[Back to main page.](Home)_
