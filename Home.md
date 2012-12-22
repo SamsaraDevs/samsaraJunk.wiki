@@ -12,3 +12,7 @@ This will not be a copy-paste of the Samsara tipboxes and then some - this will 
 * [Duke Nukem](Duke)
 * [Security Officer](SecurityOfficer)
 * [Ranger](Ranger)
+
+# Extra
+
+* [FAQs](FAQ)
