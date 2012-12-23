@@ -33,4 +33,11 @@ https://dl.dropbox.com/u/12077541/SamsaraMonsterMixer-v0.15a.pk3
 
 ***
 
+### Character palette fixes for different iwads - ZDude ###
+This fixes the palette discrepancies for characters in Heretic and HeXen, allowing them to be recolored without major issue. At the moment, does not support Ranger--will cause him to be unselectable!<br>
+http://files.drdteam.org/index.php/files/get/OB5r6FgVgn/samsara-translation-patches-v4.zip
+
+
+***
+
 _[Back to main page.](Home)_
