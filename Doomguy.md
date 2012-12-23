@@ -1,4 +1,3 @@
-### Doomguy
 **The Savior of All**<br>
 _"..."_
 
