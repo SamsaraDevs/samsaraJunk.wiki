@@ -1,0 +1,45 @@
+### Doomguy
+**The Savior of All**<br>
+_"..."_
+
+##Doomguy history
+Don't give me that. You know what Doom is. What Mario is to consoles, Doom is to PC.
+
+Well, let's assume you don't. Doomguy hails from Doom, an FPS released in 1993 as a successor to Wolfenstein 3D. In it, players took the role of a nameless space marine and basically shot demons from Hell in a variety of different colorful levels. The original design document detailed an intricate plot with NPCs, a full storyline, upgrades, multiple characters, and etc, but the resulting game basically threw the player in a room, gave them a shotgun, and said "I dunno, kill shit, demons I guess".
+
+Needless to say, it was a huge hit. It was a huge step forward in FPS technology and gameplay, and was unrivalled in regards to controversy at the time. Its multiplayer was the single biggest cause of IT laziness, and was forced to be banned on college and company networks in order to get people actually working. Nowadays, there's not really a single OS that doesn't have Doom on it, the community continues to develop and thrive, and game developers and critics continue to look to it and study it--the impact Doom has had on the entire game industry simply cannot be overstated.
+
+It was successful enough to merit several sequels and spinoffs, unfortunately none of which captured the sheer impact the first game had. But hey, it lives on. Not many other games continue to thrive 20 years after its release date, but Doom does.
+
+##Doomguy in Samsara
+Doomguy is the damage of the Heroes, and easily possesses some of the most devastating weapons. The Berserk Fist, Super Shotgun, and BFG9000 are brutal in their burst damage output--while other heroes can come close, particularly Timon's Axe and the SPNKR, none of them are as reliable or consistent as Doomguy's.<br>
+Out of all the characters, Doomguy is perhaps the easiest to pick up and play. He is a simple character with a simple arsenal that focuses on one simple thing--killing. He lacks all the special tricks, tactics, and techniques that the other characters has, but he doesn't need them. He's got two barrels of leaden death.
+
+**Strengths:** The Super Shotgun is the only weapon allowed to deal 300 damage and outshine every other weapon, yet nobody will dare call it OP.<br>
+**Weaknesses:** The majority of his weapons have trouble hitting ghosts, and his heavier burst weapons have a nasty downtime.<br>
+**Main Weapons:** Super Shotgun, Plasma Rifle<br>
+
+##Weapon loadout
+
+**Fist:**<br>
+From piddly to powerful in one simple Berserk pickup, the Fist is an interesting little weapon that
+
+**Pistol:**<br>
+Doomguy's pistol is possibly the worst starting ranged weapon out of all the heroes. Which is kind of like saying out of all the floppy clown shoes to kick a Cyberdemon in the junk with, this one has the least traction.
+
+**Shotgun:**
+
+**Super Shotgun:**<br>
+This is the reason you play Doomguy. The Super Shotgun is a devastating weapon from back to front, and mastering its intricacies is key to mastering Doomguy.
+
+**Chaingun:**<br>
+The Chaingun is probably the closest thing Doomguy has to a dedicated long-range weapon, 
+
+**Rocket Launcher:**
+
+**Plasma Rifle:**
+
+**BFG9000:**
+
+
+##Trivia
