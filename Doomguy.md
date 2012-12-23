@@ -44,3 +44,5 @@ The Chaingun is probably the closest thing Doomguy has to a dedicated long-range
 
 
 ##Trivia
+
+_[Back to main page.](Home)_
