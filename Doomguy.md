@@ -26,6 +26,8 @@ From piddly to powerful in one simple Berserk pickup, the Fist is an interesting
 **Pistol:**<br>
 Doomguy's pistol is possibly the worst starting ranged weapon out of all the heroes. Which is kind of like saying out of all the floppy clown shoes to kick a Cyberdemon in the junk with, this one has the least traction.
 
+**Chainsaw:**
+
 **Shotgun:**
 
 **Super Shotgun:**<br>
