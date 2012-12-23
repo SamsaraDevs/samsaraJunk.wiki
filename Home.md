@@ -4,7 +4,7 @@ This will not be a copy-paste of the Samsara tipboxes and then some - this will 
 
 # Classes:
 
-* [Doomguy](Doomguy)
+* [Doomguy](wiki/Doomguy)
 * [Chex Warrior](Chexguy)
 * [Corvus](Corvus)
 * [B.J. Blazkowicz](Blazkowicz)
