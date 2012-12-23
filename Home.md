@@ -10,7 +10,7 @@ This will not be a copy-paste of the Samsara tipboxes and then some - this will 
 * [B.J. Blazkowicz](Blazkowicz)
 * [Parias](Parias)
 * [Duke Nukem](Duke)
-* [Security Officer](SecurityOfficer)
+* [Security Officer](wiki/SecurityOfficer)
 * [Ranger](Ranger)
 
 # Extra:
