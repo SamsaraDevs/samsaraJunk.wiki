@@ -21,7 +21,14 @@ http://dl.dropbox.com/u/11402471/samsara_macwolfsprites_v2.wad
 
 ### Corridor 7 character - Bouncy ###
 This adds an extra character class, the Space SEAL from Corridor 7. For the ZDoom 0.27b version.<br>
-http://files.drdteam.org/index.php/files/get/z-LYkEvJoQ/samsara-c7-modified.pk3
+https://dl.dropbox.com/u/3238714/Samsara-C7.pk3
+
+
+***
+
+### Monster mixer - Minesae / Shadowlink223 ###
+This randomizes the enemy spawns for Doom/Heretic/HeXen and spawns enemies from all of the Heroes' respective games.<br>
+https://dl.dropbox.com/u/12077541/SamsaraMonsterMixer-v0.15a.pk3
 
 
 ***
