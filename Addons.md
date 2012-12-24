@@ -6,8 +6,8 @@ http://files.drdteam.org/index.php/files/get/5F86gzCOee/samsara-harmony-v2.pk3
 ***
 
 ### 10x/3x for Samsara - TerminusEst13 ###
-This is a modification of 10x by CutmanMike, which multiplies the enemy numbers and ammo given by ten. Also available is 3x, which multiplies by, well, three instead.<br>
-No, you can't combine both for 30.<br>
+This is a modification of 10x by CutmanMike, which multiplies Doom's enemy numbers and ammo given by ten. Also available is 3x, which multiplies by, well, three instead. No, you can't combine both for 30.<br>
+Only works in Doom, at the moment.<br>
 https://www.dropbox.com/s/5asc12naljytnrz/samsara-10x.wad<br>
 https://www.dropbox.com/s/3qexabn75sm3tg7/samsara-3x.wad
 
