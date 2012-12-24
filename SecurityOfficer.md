@@ -8,7 +8,7 @@ While a truly groundbreaking FPS in its own right, Marathon had the problem of b
 
 In it, the player plays as an unnamed Security Officer on the namesake spaceship Marathon, which is actually the Martian moon Deimos converted into a space ship. Aliens decide to invade and take humanity as slaves, and the Security Officer (at the behest of a ship AI named Leela) starts fighting back, while another AI named Durandal appears to have flipped his metaphorical AI shit. Plot and plot twists abound later on.
 
-Despite never registering as a blip on the PC gaming radar, it was a monumental success on the Macintosh and easily became the go-to must-have killer-app game for the OS. Unfortunately, when Bungie moved to Microsoft and the PC platform, they never looked back; that being said, the Marathon community has refused to die, and even now people can see games and the occasional mod popping up.
+Despite never registering as a blip on the PC gaming radar, it was a monumental success on the Macintosh and easily became the go-to must-have killer-app game for the OS. Unfortunately, when Bungie moved to Microsoft and the PC platform, they never looked back (aside from the occasional easter egg); that being said, the Marathon community has refused to die, and even now people can see games and the occasional mod popping up.
 
 All the Marathon games have since become freeware under [the Aleph One engine](http://marathon.sourceforge.net/).
 
@@ -42,7 +42,7 @@ Cybernetic enemies in Chex Quest are: Armored Bipedal Flemoid, Flemoid Cyclops, 
 Cybernetic enemies in Strife are: Acolytes, the Loremaster, the Programmer, the Bishop, Sentinels, Inquisitors, Crusaders, Stalkers, Turrets, Templars, and Reavers.
 
 **MA-75B Assault Rifle:**<br>
-Two separate weapon functions in this 
+The weapon that you'll be holding in your hands for most situations, the MA-75B is the definition of a bullet-spitter. Primary fire spews bullets fairly inaccurately at the rate of one every three tics, and the secondary fire launches a grenade with a light arc. Both triggers can be fired at the same time, although reloading blocks both triggers. It can hold 52 bullets and 7 grenades at any given time.
 
 **SPNKR-XP SSM Launcher:**
 
