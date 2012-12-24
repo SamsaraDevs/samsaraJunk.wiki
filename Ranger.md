@@ -17,9 +17,9 @@ Unfortunately, he's a bit frazzled these days. Soulspheres and megaspheres slip 
 
 In Deathmatch, Parias is his hard counter. His main weapons are purely explosive, of which Parias only takes a quarter damage. Unless Ranger is quadded, he's liable to meet the axe - and even then, he still has to worry about the Wraithverge, which strikes fear in anyone's heart.
 
-**Strengths:** Ranger can hit hard. Really hard. Plus, his reduced gravity allows him to rocket jump to places everyone else would die trying to get to, as well as get to blinding speeds.
-**Weaknesses:** Ranger can't go above 100 health for any decent length of time. Plus, meet him in close range and his explosives - his main tools - become a liability.
-**Main Weapons:** Rocket Launcher, Super Nailgun
+**Strengths:** Ranger can hit hard. Really hard. Plus, his reduced gravity allows him to rocket jump to places everyone else would die trying to get to, as well as get to blinding speeds.<br>
+**Weaknesses:** Ranger can't go above 100 health for any decent length of time. Plus, meet him in close range and his explosives - his main tools - become a liability.<br>
+**Main Weapons:** Rocket Launcher, Super Nailgun<br>
 
 ##Weapon loadout
 
