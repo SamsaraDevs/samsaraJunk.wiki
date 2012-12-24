@@ -14,26 +14,26 @@ It was successful enough to merit several sequels and spinoffs, unfortunately no
 Doomguy is the damage of the Heroes, and easily possesses some of the most devastating weapons. The Berserk Fist, Super Shotgun, and BFG9000 are brutal in their burst damage output--while other heroes can come close, particularly Timon's Axe and the SPNKR, none of them are as reliable or consistent as Doomguy's.
 Out of all the characters, Doomguy is perhaps the easiest to pick up and play. He is a simple character with a simple arsenal that focuses on one simple thing--killing. He lacks all the special tricks, tactics, and techniques that the other characters has, but he doesn't need them. He's got two barrels of leaden death.
 
-**Strengths:** The Super Shotgun is the only weapon allowed to deal 300 damage and outshine every other weapon, yet nobody will dare call it OP.
-**Weaknesses:** The majority of his weapons have trouble hitting ghosts, and his heavier burst weapons have a nasty downtime.
-**Main Weapons:** Super Shotgun, Plasma Rifle
+**Strengths:** The Super Shotgun is the only weapon allowed to deal 300 damage and outshine every other weapon, yet nobody will dare call it OP.<br>
+**Weaknesses:** The majority of his weapons have trouble hitting ghosts, and his heavier burst weapons have a nasty downtime.<br>
+**Main Weapons:** Super Shotgun, Plasma Rifle<br>
 
 ##Weapon loadout
 
-**Fist:**
+**Fist:**<br>
 From piddly to powerful in one simple Berserk pickup, the Fist is an interesting little weapon that is extremely variable in its effectiveness. On its own, it's a joke weapon that you'll maybe use to take down a zombieman or imp without making every other monster go batshit. _With_ the berserk, it's instead a silent killer, taking out weak enemies in one hit without alerting everyone else and even bringing the mighty Barons of Hell to their knees in the hands of a skilled berserker. And even if you don't use the berserk effect, you get a health refill. Nothing wrong with that, eh?
 
-**Pistol:**
+**Pistol:**<br>
 Doomguy's pistol is possibly the worst starting ranged weapon out of all the heroes. Which is kind of like saying out of all the floppy clown shoes to kick a Cyberdemon in the junk with, this one has the least traction.
 
 **Chainsaw:**
 
 **Shotgun:**
 
-**Super Shotgun:**
+**Super Shotgun:**<br>
 This is the reason you play Doomguy. The Super Shotgun is a devastating weapon from back to front, and mastering its intricacies is key to mastering Doomguy.
 
-**Chaingun:**
+**Chaingun:**<br>
 The Chaingun is probably the closest thing Doomguy has to a dedicated long-range weapon, 
 
 **Rocket Launcher:**
