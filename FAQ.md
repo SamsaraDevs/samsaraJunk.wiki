@@ -50,7 +50,7 @@ Both of us do research. Research for this is fun.
 **Q:** I played your mod, will you play mine?<br>
 **A:** Please stop asking me this.
 
-**Q:** omg ranger is op nerf nerf nerf nerf nerf nerf
+**Q:** omg ranger is op nerf nerf nerf nerf nerf nerf<br>
 **A:** We know.
 
 _[Back to main page.](Home)_
