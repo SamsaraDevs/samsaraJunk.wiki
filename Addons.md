@@ -5,6 +5,13 @@ http://files.drdteam.org/index.php/files/get/5F86gzCOee/samsara-harmony-v2.pk3
 
 ***
 
+### 10x for Samsara - TerminusEst13 ###
+This is a modification of 10x by CutmanMike, which multiplies the enemy numbers and ammo given by ten.<br>
+https://www.dropbox.com/s/5asc12naljytnrz/samsara-10x.wad
+
+
+***
+
 ### Duke sprites replacement - Turbo ###
 This replaces several of the weapon sprites Duke Nukem uses with their Duke Nukem 64 counterparts.<br>
 http://dl.dropbox.com/u/11402471/samsara_dukesprites.wad
