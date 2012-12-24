@@ -11,7 +11,7 @@ This will not be a copy-paste of the Samsara tipboxes and then some - this will 
 * [Parias](wiki/Parias)
 * _[Duke Nukem](Duke)_
 * [Security Officer](wiki/SecurityOfficer)
-* _[Ranger](wiki/Ranger)_
+* [Ranger](wiki/Ranger)
 
 # Extra:
 
