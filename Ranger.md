@@ -15,7 +15,9 @@ He also has mobility on his side. Ranger takes half damage from his explosions, 
 
 Unfortunately, he's a bit frazzled these days. Soulspheres and megaspheres slip through his fingers in minutes at best. Health bonuses he has a better time holding onto, but he's still no champ at getting to the superhuman levels everyone else can muster. With 100 health being Ranger's general max, he can only tank for a small window of time - and even then, don't expect him to last very long.
 
-In Deathmatch, Parias is his hard counter. His main weapons are purely explosive, of which Parias only takes a quarter damage. Unless Ranger is quadded, he's liable to meet the axe - and even then, he still has to worry about the Wraithverge, which strikes fear in anyone's heart.
+In Deathmatch, Parias is his hard counter. His main weapons are purely explosive, of which Parias only takes a quarter damage. Unless Ranger is quadded, he's liable to have any damage he does to Parias simply healed away, and end up meeting the axe - and even then, he still has to worry about the Wraithverge, which strikes fear in anyone's heart.
+
+Chexguy also gets off fairly easily, taking only 60% damage from his rockets and lightning. That won't be enough for him, though.
 
 **Strengths:** Ranger can hit hard. Really hard. Plus, his reduced gravity allows him to rocket jump to places everyone else would die trying to get to, as well as get to blinding speeds.<br>
 **Weaknesses:** Ranger can't go above 100 health for any decent length of time. Plus, meet him in close range and his explosives - his main tools - become a liability.<br>
@@ -65,7 +67,7 @@ When you get this thing, you are allowed to abandon all survival instincts - eve
 All in all, this is a tool of mass destruction in death. Make the most out of the 30 seconds you get, as you likely won't get a second chance.
 
 **Thunderbolt**<br>
-empty
+This is an oddball in Ranger's arsenal. Literally unable to do anything past medium-range combat with a range of 512 units, it is nevertheless devastating where it can hit. Dealing 30 damage 12 times per second, it's a great way to keep Doomguys the hell away. Unfortunately, since it does its damage through an explosion (to get around FBF\_NORANDOM), Parias takes only a quarter damage from this - 7 damage per shot. So yeah, if you see a Parias coming around the corner, do yourself a favor - switch to the super nailgun. Against everyone else, however, let loose. It only take a third of a second to cut everyone else down to size - half a second for Chexguy, but that's no big deal, right?
 
 ##Trivia
 
