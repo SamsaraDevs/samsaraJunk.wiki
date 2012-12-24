@@ -1,5 +1,5 @@
 **The Soul of Heroism**<br>
-_"In my left hand, I bear annihilation. In my right, I bear hope. I have been gifted the primal workings of the universe from on high. Who are you to try and defile it?"_
+_"In my left hand, I bear annihilation. In my right, I bear hope. I have been gifted the primal workings of the universe. Who are you to defile it?"_
 
 ##Parias history
 Parias hails from HeXen: Beyond Heretic, a sequel to Heretic released in 1995 by Raven Software.
