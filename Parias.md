@@ -21,28 +21,28 @@ Offsetting this is a very obvious weakness. Almost all of his weapons, sans the 
 ##Weapon loadout
 
 **Mace of Contrition:**<br>
-
+The Mace of Contrition is a nice starting melee that hits surprisingly hard (25-40 damage!), but the most notable facet about it is its autoaim. It searches for a target in a 90-degree cone in front of Parias, with a 128 range...twice the range of normal melee attacks! If you know your target is weak, be it Deathmatch or Co-op, let the satisfying crunch of spiked metal on flesh sound out--it's an easy kill that doesn't require a lot of trouble to aim.
 
 **Sapphire Wand:**<br>
-
+empty
 
 **Flechette:**<br>
-
+empty
 
 **Frost Shards:**<br>
-
+empty
 
 **Timon's Axe:**<br>
-
+empty
 
 **Serpent Staff:**<br>
-
+empty
 
 **Hammer of Retribution:**<br>
-
+empty
 
 **Firestorm:**<br>
-
+empty
 
 **Wraithverge:**<br>
 Now we're talking.
