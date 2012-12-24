@@ -8,7 +8,7 @@ This will not be a copy-paste of the Samsara tipboxes and then some - this will 
 * _[Chex Warrior](Chexguy)_
 * _[Corvus](Corvus)_
 * _[B.J. Blazkowicz](Blazkowicz)_
-* _[Parias](Parias)_
+* [Parias](wiki/Parias)
 * _[Duke Nukem](Duke)_
 * [Security Officer](wiki/SecurityOfficer)
 * _[Ranger](Ranger)_
