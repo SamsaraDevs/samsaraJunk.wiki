@@ -41,16 +41,25 @@ Cybernetic enemies in HeXen are: Jack squat, but it still makes the Centaurs'/He
 Cybernetic enemies in Chex Quest are: Armored Bipedal Flemoid, Flemoid Cyclops, Super Flemoid Cyclops, Flem Mine.<br>
 Cybernetic enemies in Strife are: Acolytes, the Loremaster, the Programmer, the Bishop, Sentinels, Inquisitors, Crusaders, Stalkers, Turrets, Templars, and Reavers.
 
-**MA-75B Assault Rifle:**<br>
+**MA-75B Assault Rifle:**
 The weapon that you'll be holding in your hands for most situations, the MA-75B is the definition of a bullet-spitter. Primary fire spews bullets fairly inaccurately at the rate of one every three tics, and the secondary fire launches a grenade with a light arc. Both triggers can be fired at the same time, although reloading blocks both triggers. It can hold 52 bullets and 7 grenades at any given time.
 
 **SPNKR-XP SSM Launcher:**
+Its downsides heavily outnumber its upsides. It's slow to lift up, slow to reload, its projectiles are slow, and it can only hold two shots at a time. On the plus side, it can fire those two shots quickly, and they ravage whatever they finally do hit - 250+ damage on a single rocket isn't rare. If you're a god at leading targets, this may very well be all you need. Then again, even a god can't circumvent your target simply looking at where the rocket is going.
 
 **TOZT-7 Napalm Unit:**
 The TOZT is a weapon that requires good maneuverability and a keen sense of enemy placement to use, and can easily be the most domineering of the SO's weapons. Its sheer rate of fire and ripping properties mean all hordes of lesser enemies will be reduced to nothing but piles of waste, while bigger enemies that can't be ripped through will just look at the SO and laugh while tearing his head off.
 
 **ONI-71 Wave Motion Cannon:**
-A combination railgun and mortar launcher, the Wave Motion Cannon is actually a siege tank weapon that has been forcibly removed.
+A combination railgun and mortar launcher, the Wave Motion Cannon is actually a siege tank weapon that has been forcibly removed. It can hold up to 8 ammo for primary fire (of which one ammo = 5 cells), and 3 shots for alternate fire (of which 1 ammo = 5 rockets). Its primary fire charges up - if you just tap the primary fire key, you'll get nothing.
+
+A level one charge releases a giant beam that rips through targets at an average damage of 175 per rip. However, it travels so fast that only the fattest monsters will get ripped through more than once. This uses one ammo.
+
+A level two charge releases a similar beam, only wherever it finally hits, it'll explode for, on average, 525 damage, leaving an average total of about 700 damage on hitting a boss with +DONTRIP. This uses two ammo.
+
+A level three charge releases a level one beam that, when it hits, explodes for, on average, 275 damage, and releases 16 miniature beams which rip for 125 damage on average, and explode for 64 damage. If, by some amazing feat, every part of this hits one monster, it will take a total of 3474 damage. This uses four ammo.
+
+Alt-fire releases a warhead that explodes for avg. 175 damage and hits for avg. 45 damage. When it explodes, it also releases 16 grenades that explode for average 110 damage and hit for avg. 22.5 damage, altogether hitting for 2340 damage on average.
 
 ##Trivia
 
