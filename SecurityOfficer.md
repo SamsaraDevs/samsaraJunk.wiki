@@ -44,6 +44,8 @@ Cybernetic enemies in Strife are: Acolytes, the Loremaster, the Programmer, the 
 **MA-75B Assault Rifle:**
 The weapon that you'll be holding in your hands for most situations, the MA-75B is the definition of a bullet-spitter. Primary fire spews bullets fairly inaccurately at the rate of one every three tics, and the secondary fire launches a grenade with a light arc. Both triggers can be fired at the same time, although reloading blocks both triggers. It can hold 52 bullets and 7 grenades at any given time.
 
+The MA-75B is your main weapon. Firing quickly, doing decent dmaage, and even assisting in mobility, it plays right into the Security Officer's role. Don't expect any sniping to be done here - this thing is less accurate than most of the shotguns in Samsara (it's less accurate than _any_ of Ranger's weapons, for example). The alt-fire is a good way to quickly soften up light hordes and heavy targets, and the asynchronous nature of the triggers means you don't even have to stop spitting bullets. It's not the best at anything, but it's the best compromise of everything.
+
 **SPNKR-XP SSM Launcher:**
 Its downsides heavily outnumber its upsides. It's slow to lift up, slow to reload, its projectiles are slow, and it can only hold two shots at a time. On the plus side, it can fire those two shots quickly, and they ravage whatever they finally do hit - 250+ damage on a single rocket isn't rare. If you're a god at leading targets, this may very well be all you need. Then again, even a god can't circumvent your target simply looking at where the rocket is going.
 
