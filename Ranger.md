@@ -1,4 +1,4 @@
-**The Survivor**<br>
+**The Survivor of Delirium**<br>
 _"I've seen things you'd go mad even imagining. And I've blown those things up."_
 
 ##Ranger history
