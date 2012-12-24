@@ -20,7 +20,7 @@ In Deathmatch, Parias is his hard counter. His main weapons are purely explosive
 Chexguy also gets off fairly easily, taking only 60% damage from his rockets and lightning. That won't be enough for him, though.
 
 **Strengths:** Ranger can hit hard. Really hard. Plus, his reduced gravity allows him to rocket jump to places everyone else would die trying to get to, as well as get to blinding speeds.<br>
-**Weaknesses:** Ranger can't go above 100 health for any decent length of time. Plus, meet him in close range and his explosives - his main tools - become a liability.<br>
+**Weaknesses:** Ranger can't go above 100 health for any decent length of time. Plus, meet him in close range and his explosives - his main tools - become a liability. Parias laughs at him.<br>
 **Main Weapons:** Rocket Launcher, Super Nailgun<br>
 
 ##Weapon loadout
