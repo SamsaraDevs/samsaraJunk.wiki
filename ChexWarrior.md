@@ -8,7 +8,7 @@ In it, the "nutritional development centers" of Bazoik are being overrun by a sl
 
 While just a total conversion of Doom and thus not innovative, unique, or special at all gameplay-wise, Chex Quest has the interesting honor of being a licensed-franchise FPS that didn't suck. When Ralston Foods approached Digital Cafe about the idea of a tie-in game, Digital Cafe went to id Software about the possibility of licensing the idtech1 engine--seeing the potential of advertising their engine to a whole new audience, id let Digital Cafe have the engine on the cheap, and Digital Cafe promptly came out with Chex Quest. Packed in specially-marked boxes of Chex cereal, it was an attempt to revitalize the brand, and it worked marvelously. Chex sales went off the chart, the idtech1 engine pounded the market again, and a sequel was commissioned not too long after. Even years after, its fanbase lasted long enough that an ex-employee of Digital Cafe produced a third installment in order to provide more Chex Quest goodness!
 
-All three games now are available for free [off Charles Jacobi's page.](http://www.chucktropolis.com/gamers.htm).
+All three games now are available for free [off Charles Jacobi's page.](http://www.chucktropolis.com/gamers.htm)
 
 ##Chex Warrior in Samsara
 Chex Warrior is the Defense of the Heroes, and because his benefits are all passive it makes him above all the easiest character to play and a great character for newcomers to cut their teeth on.
