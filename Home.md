@@ -7,7 +7,7 @@ This will not be a copy-paste of the Samsara tipboxes and then some - this will 
 * [Doomguy](wiki/Doomguy)
 * [Chex Warrior](wiki/ChexWarrior)
 * _[Corvus](Corvus)_
-* _[B.J. Blazkowicz](Blazkowicz)_
+* [B.J. Blazkowicz](wiki/Blazkowicz)
 * [Parias](wiki/Parias)
 * [Duke Nukem](wiki/DukeNukem)
 * [Security Officer](wiki/SecurityOfficer)
