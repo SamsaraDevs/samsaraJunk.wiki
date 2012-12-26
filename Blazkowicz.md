@@ -15,7 +15,7 @@ Despite these two major issues, though, B.J. is a character that can strike fear
 
 **Strengths:** Pinpoint accuracy with all weapons.<br>
 **Weaknesses:** No real close-range weapons, limited resources.<br>
-**Main Weapons:** Explosive Shotgun, RPG<br>
+**Main Weapons:** Machine Gun, Chaingun<br>
 
 ##Weapon loadout
 
