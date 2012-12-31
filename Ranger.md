@@ -26,7 +26,7 @@ Chexguy also gets off fairly easily, taking only 60% damage from his rockets and
 ##Weapon loadout
 
 **Axe**<br>
-If you're using this weapon, you either have a death wish, you're extremely cocky, you're fighting zombiemen, or all of the above. Doing a measly 40 damage per second at a piddly range of 64 units, this is truly a desperation weapon. While better than some other starting melee weapons - the bootspork and staff - this is still not a weapon you want to touch, even when Quadded.
+If you're using this weapon, you either have a death wish, you're extremely cocky, you're fighting zombiemen, or all of the above. Doing a measly 40 damage per second at a piddly range of 64 units, this is truly a desperation weapon. While better than some other starting melee weapons - the bootspoon and staff - this is still not a weapon you want to touch, even when Quadded.
 
 **Shotgun**<br>
 Out of all the floppy clown shoes you get to kick Cyberdemons in the junk with, this would be the steel-toed pair. Dealing 24 damage per shot and almost guaranteeing a pain flash on any monster fully hit with it, it's definitely the most reliable of the starting weapons, with the magnums of the Security Officer making a close second. However, unlike the magnums, you don't get to dual-wield shotguns. It is still a desperation weapon in coop, although it can be used to deter a hunter on your tail by knocking off a quarter of his health per shot. Regardless, find better weapons as soon as possible.
