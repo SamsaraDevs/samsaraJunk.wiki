@@ -59,7 +59,7 @@ A level one charge releases a giant beam that rips through targets at an average
 
 A level two charge releases a similar beam, only wherever it finally hits, it'll explode for, on average, 525 damage, leaving an average total of about 700 damage on hitting a boss with +DONTRIP. This uses two ammo.
 
-A level three charge releases a level one beam that, when it hits, explodes for, on average, 275 damage, and releases 16 miniature beams which rip for 125 damage on average, and explode for 64 damage. If, by some amazing feat, every part of this hits one monster, it will take a total of 3474 damage. This uses four ammo.
+A level three charge releases a level one beam that, when it hits, explodes for, on average, 275 damage, and releases 16 miniature waves which rip for 125 damage on average, and explode for 64 damage. If, by some amazing feat, every part of this hits one monster, it will take a total of 3474 damage. This uses four ammo.
 
 Alt-fire releases a warhead that explodes for avg. 175 damage and hits for avg. 45 damage. When it explodes, it also releases 16 grenades that explode for average 110 damage and hit for avg. 22.5 damage, altogether hitting for 2340 damage on average.
 
