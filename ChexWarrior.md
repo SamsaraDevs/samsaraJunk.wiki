@@ -13,7 +13,7 @@ All three games now are available for free [off Charles Jacobi's page.](http://w
 ##Chex Warrior in Samsara
 Chex Warrior is the Defense of the Heroes, and because his benefits are all passive it makes him above all the easiest character to play and a great character for newcomers to cut their teeth on.
 
-**Strengths:** Chex Warrior takes 20% less damage from everything and has 25% damage resistance, and inflicts no self-damage from his rockets.<br>
+**Strengths:** Chex Warrior takes 20% less damage from everything and has 25% radius damage resistance, and inflicts no self-damage from his rockets.<br>
 **Weaknesses:** His only major damaging tools are unbelievably slow.<br>
 **Main Weapons:** Zorch Propulsor, Phasing Zorcher<br>
 
