@@ -1,15 +1,17 @@
-There are loads of CVars to keep in mind. Blame Ijon for that.
+Sometimes people like certain settings over another. Sometimes people want a pretty vanilla experience, other times they wanna go balls-out crazy. After TerminusEst13 discovered the magic of archivecvar and consolecommand, he started making all sorts of cvars. After ijon joined, the number of cvars shot up dramatically.
+
+Basically what we're saying is that we're giant cvar whores.
 
 #Serverside
 
 **samsara\_banjetpack**: Since Duke's jetpack can very easily break maps, there's a CVar to disable them. Set to 1 to disable jetpacks, replacing them with 8x boot damage.<br />
 **samsara\_nocustomgravity**: Similar story with SO's and Ranger's lower gravity. Set to 1 to un-floatify them.<br />
-**samsara\_jumpmod**: Hexen should have this value set to 9 (it needs it), and Strife should have it set to -8 (otherwise maps can be broken via jumping). Everything else should have it at 0.<br />
+**samsara\_jumpmod**: Hexen should have this value set to 9 (it needs it), and Strife should have it set to -8 (otherwise maps can be broken via jumping). Everything else should have it at 0. Or maybe you could go 100 and sv_gravity 100 to watch things get crazy.<br />
 **samsara\_permault**: Determines whether slot 7 pickups respect sv\_weaponstay or not.<br />
 <br />
 **samsara\_lmsult**: Determines whether you get your slot 7 in LMS.<br />
 **samsara\_lmsunique**: Determines whether you get your unique in LMS.<br />
-**samsara\_lmslife**: Changes how much health and armor you spawn with in LMS. Setting it to 1 gives you 200 health and armor, 2 gives 300 health and armor, and so on, up to 4.<br />
+**samsara\_lmslife**: Changes how much health and armor you spawn with in LMS. Setting it to 0 gives you 100 health only. 1 gives 100 health and 100 armor, 2 gives 200 health and armor, and so on, up to 5.<br />
 
 #Clientside
 
