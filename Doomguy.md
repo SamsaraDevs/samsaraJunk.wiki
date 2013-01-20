@@ -20,33 +20,31 @@ Out of all the characters, Doomguy is perhaps the easiest to pick up and play. H
 
 ##Weapon loadout
 
-**Fist**
+**Fist**<br />
 From piddly to powerful in one simple Berserk pickup, the Fist is an interesting little weapon that is extremely variable in its effectiveness. On its own, it's a joke weapon that you'll maybe use to take down a zombieman or imp without making every other monster go batshit. _With_ the berserk, it's instead a silent killer, taking out weak enemies in one hit without alerting everyone else and even bringing the mighty Barons of Hell to their knees in the hands of a skilled berserker. And even if you don't use the berserk effect, you get a health refill. Nothing wrong with that, eh?
 
-**Pistol**
+**Pistol**<br />
 Doomguy's pistol is possibly the worst starting ranged weapon out of all the heroes. Which is kind of like saying out of all the floppy clown shoes to kick a Cyberdemon in the junk with, this one has the least traction.
 
-**Chainsaw**
+**Chainsaw**<br />
 empty
 
-**Shotgun**
+**Shotgun**<br />
 empty
 
-**Super Shotgun**
-
+**Super Shotgun**<br />
 This is the reason you play Doomguy. The Super Shotgun is a devastating weapon from back to front, and mastering its intricacies is key to mastering Doomguy.
 
-**Chaingun**
-
+**Chaingun**<br />
 The Chaingun is probably the closest thing Doomguy has to a dedicated long-range weapon, 
 
-**Rocket Launcher**
+**Rocket Launcher**<br />
 empty
 
-**Plasma Rifle**
+**Plasma Rifle**<br />
 empty
 
-**BFG9000**
+**BFG9000**<br />
 empty
 
 
