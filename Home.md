@@ -16,4 +16,5 @@ This will not be a copy-paste of the Samsara tipboxes and then some - this will 
 # Extra:
 
 * [FAQs](wiki/FAQ)
+* [Console Variables](wiki/CVars)
 * [Add-Ons](wiki/AddOns)
