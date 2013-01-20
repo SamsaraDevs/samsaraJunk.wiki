@@ -2,21 +2,21 @@ There are loads of CVars to keep in mind. Blame Ijon for that.
 
 #Serverside
 
-**samsara\_banjetpack**: Since Duke's jetpack can very easily break maps, there's a CVar to disable them. Set to 1 to disable jetpacks, replacing them with 8x boot damage.
-**samsara\_nocustomgravity**: Similar story with SO's and Ranger's lower gravity. Set to 1 to un-floatify them.
-**samsara\_jumpmod**: Hexen should have this value set to 9 (it needs it), and Strife should have it set to -8 (otherwise maps can be broken via jumping). Everything else should have it at 0.
-**samsara\_permault**: Determines whether slot 7 pickups respect sv\_weaponstay or not.
-
-**samsara\_lmsult**: Determines whether you get your slot 7 in LMS.
-**samsara\_lmsunique**: Determines whether you get your unique in LMS.
-**samsara\_lmslife**: Changes how much health and armor you spawn with in LMS. Setting it to 1 gives you 200 health and armor, 2 gives 300 health and armor, and so on, up to 4.
+**samsara\_banjetpack**: Since Duke's jetpack can very easily break maps, there's a CVar to disable them. Set to 1 to disable jetpacks, replacing them with 8x boot damage.<br />
+**samsara\_nocustomgravity**: Similar story with SO's and Ranger's lower gravity. Set to 1 to un-floatify them.<br />
+**samsara\_jumpmod**: Hexen should have this value set to 9 (it needs it), and Strife should have it set to -8 (otherwise maps can be broken via jumping). Everything else should have it at 0.<br />
+**samsara\_permault**: Determines whether slot 7 pickups respect sv\_weaponstay or not.<br />
+<br />
+**samsara\_lmsult**: Determines whether you get your slot 7 in LMS.<br />
+**samsara\_lmsunique**: Determines whether you get your unique in LMS.<br />
+**samsara\_lmslife**: Changes how much health and armor you spawn with in LMS. Setting it to 1 gives you 200 health and armor, 2 gives 300 health and armor, and so on, up to 4.<br />
 
 #Clientside
 
-**samsara\_cl\_printpickup**: In case you liked the old behaviour, setting this 1 causes pickup messages to be Print'd, rather than Log'd.
-**samsara\_cl\_expparticles**: Controls how many particles Ranger's exposives spew out. 0 means "use default". Use a negative number to disable them altogether.
-**samsara\_cl\_norecoil**: Controls whether Ranger's weapons recoil.
-**samsara\_cl\_sinerecoil**: Controls whether Ranger's downward recoil movement uses a sine wave, rather than a parabola.
-**samsara\_cl\_weaponhud**: Controls whether the weapon bar at the top of your screen appears. Defaults to 1.
-**samsara\_cl\_vanilladoom**: If set to 1, disables the smoother weapon animations for Doomguy.
-**samsara\_cl\_wolfmove**: If set to 1, enables classic movement on B.J. and any addon characters that use his movement style.
+**samsara\_cl\_printpickup**: In case you liked the old behaviour, setting this 1 causes pickup messages to be Print'd, rather than Log'd.<br />
+**samsara\_cl\_expparticles**: Controls how many particles Ranger's exposives spew out. 0 means "use default". Use a negative number to disable them altogether.<br />
+**samsara\_cl\_norecoil**: Controls whether Ranger's weapons recoil.<br />
+**samsara\_cl\_sinerecoil**: Controls whether Ranger's downward recoil movement uses a sine wave, rather than a parabola.<br />
+**samsara\_cl\_weaponhud**: Controls whether the weapon bar at the top of your screen appears. Defaults to 1.<br />
+**samsara\_cl\_vanilladoom**: If set to 1, disables the smoother weapon animations for Doomguy.<br />
+**samsara\_cl\_wolfmove**: If set to 1, enables classic movement on B.J. and any addon characters that use his movement style.<br />
