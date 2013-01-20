@@ -6,7 +6,7 @@ Basically what we're saying is that we're giant cvar whores.
 
 **samsara\_banjetpack**: Since Duke's jetpack can very easily break maps, there's a CVar to disable them. Set to 1 to disable jetpacks, replacing them with 8x boot damage.<br />
 **samsara\_nocustomgravity**: Similar story with SO's and Ranger's lower gravity. Set to 1 to un-floatify them.<br />
-**samsara\_jumpmod**: Hexen should have this value set to 9 (it needs it), and Strife should have it set to -8 (otherwise maps can be broken via jumping). Everything else should have it at 0. Or maybe you could go 100 and sv_gravity 100 to watch things get crazy.<br />
+**samsara\_jumpmod**: Hexen should have this value set to 9 (it needs it), and Strife should have it set to -8 (otherwise maps can be broken via jumping). Everything else should have it at 0. Or maybe you could go 100 and sv\_gravity 100 to watch things get crazy.<br />
 **samsara\_permault**: Determines whether slot 7 pickups respect sv\_weaponstay or not.<br />
 **samsara\_lmsult**: Determines whether you get your slot 7 in LMS.<br />
 **samsara\_lmsunique**: Determines whether you get your unique in LMS.<br />
