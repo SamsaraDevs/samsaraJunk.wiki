@@ -22,7 +22,7 @@ http://dl.dropbox.com/u/11402471/samsara_dukesprites.wad
 ***
 
 ### B.J. sprites/sound replacement - Turbo ###
-This replaces several of the weapon sprites and sounds B.J. Blazkowicz uses with the Jaguar counterparts.<br>
+This replaces several of the weapon sprites and sounds B.J. Blazkowicz uses with the Macintosh counterparts.<br>
 http://dl.dropbox.com/u/11402471/samsara_macwolfsprites_v2.wad
 
 
