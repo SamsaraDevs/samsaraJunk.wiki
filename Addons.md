@@ -25,6 +25,11 @@ http://dl.dropbox.com/u/11402471/samsara_dukesprites.wad
 This replaces several of the weapon sprites and sounds B.J. Blazkowicz uses with the Macintosh counterparts.<br>
 http://dl.dropbox.com/u/11402471/samsara_macwolfsprites_v2.wad
 
+***
+
+### B.J. sprites replacement - Oddbrother ###
+This replaces several of the weapon sprites B.J. Blazkowicz uses with the Jaguar counterparts.<br>
+http://dl.dropbox.com/u/17023350/samsara_jagwolfsprites.wad
 
 ***
 
