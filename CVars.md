@@ -12,6 +12,8 @@ Basically what we're saying is that we're giant cvar whores.
 **samsara\_lmsult**: Determines whether you get your slot 7 in LMS.<br />
 **samsara\_lmsunique**: Determines whether you get your unique in LMS.<br />
 **samsara\_lmslife**: Changes how much health and armor you spawn with in LMS. Setting it to 0 gives you 100 health only. 1 gives 100 health and 100 armor, 2 gives 200 health and armor, and so on, up to 5.<br />
+**samsara\_peoplediewhentheyarekilled**: You die. You explode. A value of 1 makes a 512 damage, 384 radius explosions; 2 makes 1024/768 explosions; 3 makes 8192/2048 explosions. Defaults to 0.<br />
+**samsara\_armormode**: If at 0, normal armor spawns. If at 1, Quake-style armor spawns instead. Defaults to 0.<br />
 
 #Clientside
 
