@@ -16,6 +16,8 @@ Basically what we're saying is that we're giant cvar whores.
 **samsara\_chainsawstart**: If at 1, you get your Slot 1 on spawn. If at 2, it also comes with full ammo. Defaults to 0.<br />
 **samsara\_uniquestart**: If at 1, you get a unique on enter, If at 2, you get all your uniques at enter. If at 3, you get a unique on all spawns. If at 4, you get all your uniques on all spawns. Defaults to 0.<br />
 **samsara\_punchdrunk**: If at 1, all your non-fist weapons are stripped on enter. If at 2, all your non-fist weapons are stripped whenever you spawn. Defaults to 0.<br />
+**samsara\_nohealthcap**: As the name suggests, this removes the 100/200 health cap on characters, allowing them to max out their health as high as they want. Useful for slaughtermaps, or just for a little extra lastability. Note that Corvus'/Parias' health inventory items are not carryable anymore in this mode, for obvious reasons.
+**samsara\_nomonologues**: Don't wanna wade through a giant paragraph, just wanna meet the boss and kick ass? Switch this to 1, and there'll be no more boss yammerings.
 
 #Clientside
 
