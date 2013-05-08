@@ -20,29 +20,29 @@ Basically what we're saying is that we're giant cvar whores.
 **samsara\_armormode**: Determines the types of armor that spawn.
 - Mode 0: Everything is normal.
 - Mode 1: Quake-style armor.
- - Green armor: green color, 100AP, 30% protection
- - Yellow armor: yellow color, 150AP, 60% protection
- - If yellow armor is on the map:
-  - Blue armor: red color, 200AP, 80% protection
-  - Red armor: silver color, 250AP, 90% protection, fire resistance
- - Otherwise:
-  - Blue armor: yellow color, 150AP, 60% protection
-  - Red armor: red color, 200AP, 80% protection
+  - Green armor: green color, 100AP, 30% protection
+  - Yellow armor: yellow color, 150AP, 60% protection
+  - If yellow armor is on the map:
+    - Blue armor: red color, 200AP, 80% protection
+    - Red armor: silver color, 250AP, 90% protection, fire resistance
+  - Otherwise:
+    - Blue armor: yellow color, 150AP, 60% protection
+    - Red armor: red color, 200AP, 80% protection
 
 - Mode 2: Quake-style armor, with each armor moved up one slot.
- - Green armor: yellow color, 150AP, 60% protection
- - Yellow armor: yellow color, 150AP, 60% protection
- - Blue armor: red color, 200AP, 80% protection
- - Red armor: silver color, 250AP, 90% protection, fire resistance
+  - Green armor: yellow color, 150AP, 60% protection
+  - Yellow armor: yellow color, 150AP, 60% protection
+  - Blue armor: red color, 200AP, 80% protection
+  - Red armor: silver color, 250AP, 90% protection, fire resistance
 
 - Mode 3: Marathon-style armor. All armors have 100% protection.
- - Green armor: green color, 100AP
- - Yellow armor: orange color, 150AP
- - If yellow armor is on the map:
-  - Blue armor: purple color, 200AP
- - Otherwise:
-  - Blue armor: yellow color, 200AP
- - Red armor: purple color, 300AP
+  - Green armor: green color, 100AP
+  - Yellow armor: orange color, 150AP
+  - If yellow armor is on the map:
+  - Blue armor: 
+    - If yellow armor is on the map, purple color, 300AP
+    - Otherwise, yellow color, 200AP
+  - Red armor: purple color, 300AP
 
 - Mode 4: No armor.
 
