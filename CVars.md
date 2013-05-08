@@ -11,11 +11,39 @@ Basically what we're saying is that we're giant cvar whores.
 **samsara\_permault**: Determines whether slot 7 pickups respect sv\_weaponstay or not.<br />
 **samsara\_lmsult**: Determines whether you get your slot 7 in LMS.<br />
 **samsara\_lmslife**: Changes how much health and armor you spawn with in LMS. Setting it to 0 gives you 100 health only. 1 gives 100 health and 100 armor, 2 gives 200 health and armor, and so on, up to 5.<br />
-**samsara\_peoplediewhentheyarekilled**: You die. You explode. A value of 1 makes a 512 damage, 384 radius explosions; 2 makes 1024/768 explosions; 3 makes 8192/2048 explosions. Defaults to 0.<br />
-**samsara\_armormode**: If at 0, normal armor spawns. If at 1, Quake-style armor spawns instead. Defaults to 0.<br />
 **samsara\_chainsawstart**: If at 1, you get your Slot 1 on spawn. If at 2, it also comes with full ammo. Defaults to 0.<br />
 **samsara\_uniquestart**: If at 1, you get a unique on enter, If at 2, you get all your uniques at enter. If at 3, you get a unique on all spawns. If at 4, you get all your uniques on all spawns. Defaults to 0.<br />
-**samsara\_punchdrunk**: If at 1, all your non-fist weapons are stripped on enter. If at 2, all your non-fist weapons are stripped whenever you spawn. Defaults to 0.<br />
+**samsara\_peoplediewhentheyarekilled**: You die. You explode. A value of 1 makes a 512 damage, 384 radius explosions; 2 makes 1024/768 explosions; 3 makes 8192/2048 explosions. Defaults to 0.<br />
+**samsara\_punchdrunk**: If on, all your non-fist weapons are taken, all non-chainsaw weapons disabled, and all ranged weapons are replaced with melee weapons. Defaults to 0.<br />
+**samsara\_nohealthcap**: Determines whether health pickups stop at your max health, or go on effectively forever. Defaults to 0.<br />
+**samsara\_armormode**: Determines the types of armor that spawn.
+- Mode 0: Everything is normal.
+- Mode 1: Quake-style armor.
+ - Green armor: green color, 100AP, 30% protection
+ - Yellow armor: yellow color, 150AP, 60% protection
+ - If yellow armor is on the map:
+  - Blue armor: red color, 200AP, 80% protection
+  - Red armor: silver color, 250AP, 90% protection, fire resistance
+ - Otherwise:
+  - Blue armor: yellow color, 150AP, 60% protection
+  - Red armor: red color, 200AP, 80% protection
+
+- Mode 2: Quake-style armor, with each armor moved up one slot.
+ - Green armor: yellow color, 150AP, 60% protection
+ - Yellow armor: yellow color, 150AP, 60% protection
+ - Blue armor: red color, 200AP, 80% protection
+ - Red armor: silver color, 250AP, 90% protection, fire resistance
+
+- Mode 3: Marathon-style armor. All armors have 100% protection.
+ - Green armor: green color, 100AP
+ - Yellow armor: orange color, 150AP
+ - If yellow armor is on the map:
+  - Blue armor: purple color, 200AP
+ - Otherwise:
+  - Blue armor: yellow color, 200AP
+ - Red armor: purple color, 300AP
+
+- Mode 4: No armor.
 
 #Clientside
 
