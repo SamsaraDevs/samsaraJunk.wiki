@@ -15,7 +15,7 @@ Basically what we're saying is that we're giant cvar whores.
 **samsara\_uniquestart**: If at 1, you get a unique on enter, If at 2, you get all your uniques at enter. If at 3, you get a unique on all spawns. If at 4, you get all your uniques on all spawns. Defaults to 0.<br />
 **samsara\_peoplediewhentheyarekilled**: You die. You explode. A value of 1 makes a 512 damage, 384 radius explosions; 2 makes 1024/768 explosions; 3 makes 8192/2048 explosions. Defaults to 0.<br />
 **samsara\_punchdrunk**: If on, all your non-fist weapons are taken, all non-chainsaw weapons disabled, and all ranged weapons are replaced with melee weapons. Defaults to 0.<br />
-**samsara\_punchdrunkuniques**: If on, the Punchdrunk uniques are used instead of normal uniques. Defaults to 0.
+**samsara\_punchdrunkuniques**: If on, the Punchdrunk uniques are used instead of normal uniques. Defaults to 0.<br />
 **samsara\_nohealthcap**: Determines whether health pickups stop healing normally, or go on effectively forever. If this is on, Parias and Corvus cannot carry health items. Defaults to 0.<br />
 **samsara\_nomonologues**: Don't wanna wade through a giant paragraph, just wanna meet the boss and kick ass? Switch this to 1, and there'll be no more boss yammerings.<br />
 **samsara\_armormode**: Determines the types of armor that spawn.
