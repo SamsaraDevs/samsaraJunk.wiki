@@ -2,6 +2,14 @@ Sometimes people like certain settings over another. Sometimes people want a pre
 
 Basically what we're saying is that we're giant cvar whores.
 
+##
+FOR ZDOOMERS:
+When first making these CVars, you have to set and archive them first. Basically:
+  set <cvarname> <value>
+  archivecvar <cvarname>
+
+You only need to do this once.
+
 #Serverside
 
 **samsara\_banjetpack**: Since Duke's jetpack can very easily break maps, there's a CVar to disable them. Set to 1 to disable jetpacks, replacing them with 8x boot damage.<br />
