@@ -2,7 +2,7 @@ Sometimes people like certain settings over another. Sometimes people want a pre
 
 Basically what we're saying is that we're giant cvar whores.
 
-##FOR ZDOOMERS
+###FOR ZDOOMERS
 
 When first making these CVars, you have to set and archive them first. Basically:
 
