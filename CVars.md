@@ -5,8 +5,9 @@ Basically what we're saying is that we're giant cvar whores.
 ##
 FOR ZDOOMERS:
 When first making these CVars, you have to set and archive them first. Basically:
-  set <cvarname> <value>
-  archivecvar <cvarname>
+
+    set <cvarname> <value>
+    archivecvar <cvarname>
 
 You only need to do this once.
 
