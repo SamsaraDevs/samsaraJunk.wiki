@@ -1,4 +1,4 @@
-Sometimes people like certain settings over another. Sometimes people want a pretty vanilla experience, other times they wanna go balls-out crazy. After TerminusEst13 discovered the magic of archivecvar and consolecommand, he started making all sorts of cvars. After ijon joined, the number of cvars shot up dramatically.
+Sometimes people like certain settings over another. Sometimes people want a pretty vanilla experience, other times they wanna go balls-out crazy. After TerminusEst13 discovered the magic of archivecvar and consolecommand, he started making all sorts of cvars. After ijon joined, the number of cvars shot up dramatically. 0.29 rolled around, and suddenly the amount of serverside CVars doubled in response to "so what do we do now".
 
 Basically what we're saying is that we're giant cvar whores.
 
