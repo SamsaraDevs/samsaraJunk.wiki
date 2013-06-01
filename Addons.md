@@ -55,8 +55,8 @@ http://files.drdteam.org/index.php/files/get/62npZ1nJ91/samsara-translation-patc
 ***
 
 ### Marathon 1 sound replacement for SO - tehvappy50 ###
-This replaces some of the SecurityOfficer's sounds with their Marathon 1 versions.<br>
-https://dl.dropbox.com/u/84040113/samsaramarathonsounds.pk3
+This replaces the SecurityOfficer's weapon sounds (some of them) and the Pfhor sounds with their Marathon 1 versions.<br>
+https://www.copy.com/s/cBwFcgk9PT9B/samsaramarathonsounds.pk3
 
 ***
 _[Back to main page.](Home)_
