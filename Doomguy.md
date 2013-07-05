@@ -14,9 +14,9 @@ It was successful enough to merit several sequels and spinoffs, unfortunately no
 Doomguy is the damage of the Heroes, and easily possesses some of the most devastating weapons. The Berserk Fist, Super Shotgun, and BFG9000 are brutal in their burst damage output--while other heroes can come close, particularly Timon's Axe and the SPNKR, none of them are as reliable or consistent as Doomguy's.
 Out of all the characters, Doomguy is perhaps the easiest to pick up and play. He is a simple character with a simple arsenal that focuses on one simple thing--killing. He lacks all the special tricks, tactics, and techniques that the other characters has, but he doesn't need them. He's got two barrels of leaden death.
 
-*Strengths:* The Super Shotgun is the only weapon allowed to deal 300 damage and outshine every other weapon, yet nobody will dare call it OP.<br>
-*Weaknesses:* The majority of his weapons have trouble hitting ghosts, and his heavier burst weapons have a nasty downtime.<br>
-*Main Weapons:* Super Shotgun, Plasma Rifle<br>
+**Strengths:** The Super Shotgun is the only weapon allowed to deal 300 damage and outshine every other weapon, yet nobody will dare call it OP.<br>
+**Weaknesses:** The majority of his weapons have trouble hitting ghosts, and his heavier burst weapons have a nasty downtime.<br>
+**Main Weapons:** Super Shotgun, Plasma Rifle<br>
 
 ##Weapon loadout
 
