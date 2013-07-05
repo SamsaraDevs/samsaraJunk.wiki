@@ -11,7 +11,7 @@
 **A:** Please don't.
 
 **Q:** What's with the stupid roles? Just add characters, don't worry about how they play with each other!<br>
-**A:** Roles were implemented partially to help us get an idea of how a char should be balanced against the others, partially implemented so people could guess right off the bat how to play characters, and partially implemented to stave off the incessant flow of "omg add this char and this char and this char they'd be SO AWESOME!!".<br>
+**A:** Roles were implemented partially to help me get an idea of how a char should be balanced against the others, partially implemented so people could guess right off the bat how to play characters, and partially implemented to stave off the incessant flow of "omg add this char and this char and this char they'd be SO AWESOME!!".<br>
 It has been only marginally successful at the latter.
 
 **Q:** But the characters are all generally pretty alike with each other...<br>
