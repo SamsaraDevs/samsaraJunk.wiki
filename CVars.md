@@ -11,13 +11,26 @@ Basically what we're saying is that we're giant cvar whores.
 **samsara\_permault**: Determines whether slot 7 pickups respect sv\_weaponstay or not.<br />
 **samsara\_lmsult**: Determines whether you get your slot 7 in LMS.<br />
 **samsara\_lmslife**: Changes how much health and armor you spawn with in LMS. Setting it to 0 gives you 100 health only. 1 gives 100 health and 100 armor, 2 gives 200 health and armor, and so on, up to 5.<br />
+**samsara\_lmsrules**: Determines whether or not LMS rules are used.<br />
 **samsara\_chainsawstart**: If at 1, you get your Slot 1 on spawn. If at 2, it also comes with full ammo. Defaults to 0.<br />
 **samsara\_uniquestart**: If at 1, you get a unique on enter, If at 2, you get all your uniques at enter. If at 3, you get a unique on all spawns. If at 4, you get all your uniques on all spawns. Defaults to 0.<br />
+**samsara\_backpackstart**: If at 1, you get a backpack on spawn. Defaults to 0.<br />
 **samsara\_peoplediewhentheyarekilled**: You die. You explode. A value of 1 makes a 512 damage, 384 radius explosions; 2 makes 1024/768 explosions; 3 makes 8192/2048 explosions. Defaults to 0.<br />
 **samsara\_punchdrunk**: If on, all your non-fist weapons are taken, all non-chainsaw weapons disabled, and all ranged weapons are replaced with melee weapons. Defaults to 0.<br />
 **samsara\_punchdrunkuniques**: If on, the Punchdrunk uniques are used instead of normal uniques. Defaults to 0.<br />
 **samsara\_nohealthcap**: Determines whether health pickups stop healing normally, or go on effectively forever. If this is on, Parias and Corvus cannot carry health items. Defaults to 0.<br />
 **samsara\_nomonologues**: Don't wanna wade through a giant paragraph, just wanna meet the boss and kick ass? Switch this to 1, and there'll be no more boss yammerings.<br />
+**samsara\_noult**: If set to 1, slot 7 weapons will not spawn.<br />
+**samsara\_nounique**: If set to 1, unique items will not spawn.<br />
+**samsara\_noinvuln**: If set to 1, invulnerability powerups will not spawn.<br />
+**samsara\_superturboturkeypuncher3000**: Causes chickens to rain endlessly from the sky. If set to 1, aggressive chickens will spawn. If set to 2, cowardly ones will spawn. If set to 3, friendly ones will spawn. Defaults to 0.<br />
+**samsara\_superturboturkeylimit**: Determines the amount of chicken kills a player needs to win. Defaults to 0 (which is unlimited).<br />
+**samsara\_superturboturkeyfrequency**: Determines the chicken spawn rate in tics. Defaults to 35 (which is one second).<br />
+**samsara\_classiclaz**: If set to 1, the LAZ Device will have its BFG9000-like function.<br />
+**samsara\_allcanrj**: If set to 1, Chex/BJ/Parias will be able to rocketjump.<br />
+**samsara\_ban[class]**: Prevents a class from being playable. [class] can be: doomguy, chex, corvus, bj, parias, duke, so, and ranger.<br />
+**samsara\_[class]damage**: Adjusts a class's damage multiplier. Can go from -10 to 30.<br />
+**samsara\_[class]defense**: Adjusts a class's defense multiplier. Can go from -10 to 20.<br />
 **samsara\_armormode**: Determines the types of armor that spawn.
 - Mode 0: Everything is normal.
 - Mode 1: Quake-style armor.
