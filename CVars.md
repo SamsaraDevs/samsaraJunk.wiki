@@ -18,6 +18,7 @@ Basically what we're saying is that we're giant cvar whores.
 **samsara\_peoplediewhentheyarekilled**: You die. You explode. A value of 1 makes a 512 damage, 384 radius explosions; 2 makes 1024/768 explosions; 3 makes 8192/2048 explosions. Defaults to 0.<br />
 **samsara\_punchdrunk**: If on, all your non-fist weapons are taken, all non-chainsaw weapons disabled, and all ranged weapons are replaced with melee weapons. Defaults to 0.<br />
 **samsara\_punchdrunkuniques**: If on, the Punchdrunk uniques are used instead of normal uniques. Defaults to 0.<br />
+**samsara\_punchdrunksaws**: If on, the Punchdrunk chainsaws are used instead of normal chainsaws. Defaults to 0.<br />
 **samsara\_nohealthcap**: Determines whether health pickups stop healing normally, or go on effectively forever. If this is on, Parias and Corvus cannot carry health items. Defaults to 0.<br />
 **samsara\_nomonologues**: Don't wanna wade through a giant paragraph, just wanna meet the boss and kick ass? Switch this to 1, and there'll be no more boss yammerings.<br />
 **samsara\_noult**: If set to 1, slot 7 weapons will not spawn.<br />
@@ -63,6 +64,7 @@ Basically what we're saying is that we're giant cvar whores.
 #Clientside
 
 **samsara\_cl\_printpickup**: In case you liked the old behaviour, setting this 1 causes pickup messages to be Print'd, rather than Log'd.<br />
+**samsara\_cl\_noadditivepickups**: If set to 1, item pickups will not use additive translucency, primarily so bloom users are able to see them more easily.<br />
 **samsara\_cl\_expparticles**: Controls how many particles Ranger's exposives spew out. 0 means "use default". Use a negative number to disable them altogether.<br />
 **samsara\_cl\_norecoil**: Controls whether Ranger's weapons recoil.<br />
 **samsara\_cl\_sinerecoil**: Controls whether Ranger's downward recoil movement uses a sine wave, rather than a parabola.<br />
