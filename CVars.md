@@ -11,7 +11,7 @@ Basically what we're saying is that we're giant cvar whores.
 **samsara\_permault**: Determines whether slot 7 pickups respect sv\_weaponstay or not.<br />
 **samsara\_lmsult**: Determines whether you get your slot 7 in LMS.<br />
 **samsara\_lmslife**: Changes how much health and armor you spawn with in LMS. Setting it to 0 gives you 100 health only. 1 gives 100 health and 100 armor, 2 gives 200 health and armor, and so on, up to 5.<br />
-**samsara\_lmsrules**: Determines whether or not LMS rules are used.<br />
+**samsara\_lmsrules**: Determines whether or not LMS rules (all weapons/ammo, increased health armor, etc) are used in non-LMS play.<br />
 **samsara\_chainsawstart**: If at 1, you get your Slot 1 on spawn. If at 2, it also comes with full ammo. Defaults to 0.<br />
 **samsara\_uniquestart**: If at 1, you get a unique on enter, If at 2, you get all your uniques at enter. If at 3, you get a unique on all spawns. If at 4, you get all your uniques on all spawns. Defaults to 0.<br />
 **samsara\_backpackstart**: If at 1, you get a backpack on spawn. Defaults to 0.<br />
@@ -26,7 +26,7 @@ Basically what we're saying is that we're giant cvar whores.
 **samsara\_noinvuln**: If set to 1, invulnerability powerups will not spawn.<br />
 **samsara\_superturboturkeypuncher3000**: Causes chickens to rain endlessly from the sky. If set to 1, aggressive chickens will spawn. If set to 2, cowardly ones will spawn. If set to 3, friendly ones will spawn. Defaults to 0.<br />
 **samsara\_superturboturkeylimit**: Determines the amount of chicken kills a player needs to win. Defaults to 0 (which is unlimited).<br />
-**samsara\_superturboturkeyfrequency**: Determines the chicken spawn rate in tics. Defaults to 35 (which is one second).<br />
+**samsara\_superturboturkeyfrequency**: Determines the chicken spawn rate in tics. Defaults to 35 (35 tics being one second).<br />
 **samsara\_classiclaz**: If set to 1, the LAZ Device will have its BFG9000-like function.<br />
 **samsara\_allcanrj**: If set to 1, Chex/BJ/Parias will be able to rocketjump.<br />
 **samsara\_ban[class]**: Prevents a class from being playable. [class] can be: doomguy, chex, corvus, bj, parias, duke, so, and ranger.<br />
