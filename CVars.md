@@ -51,7 +51,7 @@ Basically what we're saying is that we're giant cvar whores.
   - Red armor: silver color, 250AP, 90% protection, fire resistance
 
 - Mode 3: Marathon-style armor. All armors have 100% protection.
-  - Green armor: green color, 100AP
+  - Green armor: red color, 100AP
   - Yellow armor: orange color, 150AP
   - If yellow armor is on the map:
   - Blue armor: 
