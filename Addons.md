@@ -51,12 +51,11 @@ https://dl.dropbox.com/u/12077541/SamsaraMonsterMixer-v0.15a.pk3
 This fixes the palette discrepancies for characters in Heretic and HeXen, allowing them to be recolored without major issue.<br>
 http://files.drdteam.org/index.php/files/get/62npZ1nJ91/samsara-translation-patches-v5.zip
 
-
 ***
 
-### Marathon 1 sound replacement for SO - tehvappy50 ###
-This replaces the SecurityOfficer's weapon sounds (some of them) and the Pfhor sounds with their Marathon 1 versions.<br>
-https://www.copy.com/s/cBwFcgk9PT9B/samsaramarathonsounds.pk3
+### Doom64guy Replacement for Doomguy - Flynn_Taggart95 ###
+This replaces Doomguy's weapons and player sprites with their Doom 64 versions (works only with the zandronum version at the moment).<br>
+http://www.mediafire.com/download/2c8nylsnswsqgse/samsara-doom64guy.pk3
 
 ***
 _[Back to main page.](Home)_
