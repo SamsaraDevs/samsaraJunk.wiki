@@ -20,7 +20,7 @@ Despite these two major issues, though, B.J. is a character that can strike fear
 ##Weapon loadout
 
 **Knife:**<br>
-empty
+The fastest melee weapon in Samsara. The Knife is, basically, a weaker version of the chainsaw. While not doing a lot damage, it's able to kill a zombieman in a few seconds. And it's one of the few weapons which can be upgraded permanently. Via his slot 1 being a knife upgrade.
 
 **Luger:**<br>
 empty
