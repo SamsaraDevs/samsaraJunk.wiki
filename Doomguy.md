@@ -24,19 +24,19 @@ Out of all the characters, Doomguy is perhaps the easiest to pick up and play. H
 From piddly to powerful in one simple Berserk pickup, the Fist is an interesting little weapon that is extremely variable in its effectiveness. On its own, it's a joke weapon that you'll maybe use to take down a zombieman or imp without making every other monster go batshit. _With_ the berserk, it's instead a silent killer, taking out weak enemies in one hit without alerting everyone else and even bringing the mighty Barons of Hell to their knees in the hands of a skilled berserker. And even if you don't use the berserk effect, you get a health refill. Nothing wrong with that, eh?
 
 **Pistol**<br />
-Doomguy's pistol is possibly the worst starting ranged weapon out of all the heroes. Which is kind of like saying out of all the floppy clown shoes to kick a Cyberdemon in the junk with, this one has the least traction.
+Doomguy's pistol is possibly the worst starting ranged weapon out of all the heroes. Which is kind of like saying out of all the floppy clown shoes to kick a Cyberdemon in the junk with, this one has the least traction. While the fist shot form it is the most accurate, the rest will begin to spread out a bit and will hamper firing at long range.
 
 **Chainsaw**<br />
-empty
+Putting out a constant stream of pain. The Chainsaw is a very good slot 1 weapon, being able to keep up a very fast rate of fire, the Chainsaw has an autotarget that may get in the way in co-op.
 
 **Shotgun**<br />
-empty
+The weapon that most people that have played Doom stuck to. The shotgun is one of the few things Doomguy has to an accurate weapon. Firing 7 pellets in one shot, the Shotgun has a vertical spread. Thus allowing it to be able to take out more than one monster at long range.
 
 **Super Shotgun**<br />
-This is the reason you play Doomguy. The Super Shotgun is a devastating weapon from back to front, and mastering its intricacies is key to mastering Doomguy.
+This is the reason you play Doomguy. The Super Shotgun is a devastating weapon from back to front, and mastering its intricacies is key to mastering Doomguy. Firing 19 pellets in a _very_ random spread. The Super Shotgun is devastating at close-range while it suffers a lot at long-range.
 
 **Chaingun**<br />
-The Chaingun is probably the closest thing Doomguy has to a dedicated long-range weapon, 
+The Chaingun is probably the closest thing Doomguy has to a dedicated long-range weapon, firing two bullets in a very small spread. The Chaingun's first two shots are always the most accurate, then after that it will start to have said spread.
 
 **Rocket Launcher**<br />
 empty
@@ -45,8 +45,8 @@ empty
 empty
 
 **BFG9000**<br />
-empty
-
+The one. The only, the BFG 9000 is a weapon that has the highest damage output in all of Samsara.
+When the trigger is pulled, there is a pause of roughly a second before a green and white plasma ball is ejected. If the large plasma ball hits a solid object, it explodes and causes 100-800 hit points of damage to the target, in round multiples of 100. After a further pause of about half a second, additional damage is calculated: 40 invisible tracer rays are emitted by the player in a cone-shaped area (about 45° half-angle) in the direction the plasma ball was fired. (If the player has turned around, the direction of the rays does not change — they are still traced in the direction of firing of the original plasma ball. If he has moved to another location, their origin moves along with him.) Each ray causes 49-87 points of damage if it hits a solid object. Even Cyberdemons and Spider Masterminds, which are immune to blast damage, are affected by these rays.
 
 ##Trivia
 
