@@ -24,7 +24,7 @@ Out of all the characters, Doomguy is perhaps the easiest to pick up and play. H
 From piddly to powerful in one simple Berserk pickup, the Fist is an interesting little weapon that is extremely variable in its effectiveness. On its own, it's a joke weapon that you'll maybe use to take down a zombieman or imp without making every other monster go batshit. _With_ the berserk, it's instead a silent killer, taking out weak enemies in one hit without alerting everyone else and even bringing the mighty Barons of Hell to their knees in the hands of a skilled berserker. And even if you don't use the berserk effect, you get a health refill. Nothing wrong with that, eh?
 
 **Pistol**<br />
-Doomguy's pistol is possibly the worst starting ranged weapon out of all the heroes. Which is kind of like saying out of all the floppy clown shoes to kick a Cyberdemon in the junk with, this one has the least traction. While the fist shot form it is the most accurate, the rest will begin to spread out a bit and will hamper firing at long range.
+Doomguy's pistol is possibly the worst starting ranged weapon out of all the heroes. Which is kind of like saying out of all the floppy clown shoes to kick a Cyberdemon in the junk with, this one has the least traction. While the fist shot from it is the most accurate, the rest will begin to spread out a bit and will hamper firing at long range.
 
 **Chainsaw**<br />
 Putting out a constant stream of pain. The Chainsaw is a very good slot 1 weapon, being able to keep up a very fast rate of fire, the Chainsaw has an autotarget that may get in the way in co-op.
