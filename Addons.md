@@ -64,4 +64,10 @@ This replaces Doomguy's weapons and player sprites with their Doom 64 versions (
 http://www.mediafire.com/download/q47dbc6k7m7juma/samsara-doom64guy.pk3
 
 ***
+
+### Samsara music pack - Flynn_Taggart95 ###
+This adds music from the heroes respective games.(read the readme for the changemus codes)<br>
+https://www.dropbox.com/s/ideosouxu6tnts6/samsara-mus.zip
+
+***
 _[Back to main page.](Home)_
