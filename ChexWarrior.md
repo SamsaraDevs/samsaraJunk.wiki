@@ -38,7 +38,7 @@ For long-range encounters, the Super Large Zorcher is a wonderful weapon to have
 When it comes to mid-range suppression, the Phasing Zorcher does a better job. When it comes to long range power, the Super Large Zorcher also does a better job. The Rapid Zorcher, however, is a nice compromise between the two, capable of going from long range to medium range easily depending upon whether it's tapped or held.
 
 **Zorch Propulsor:**<br>
-The Zorch Propulsor is perhaps the strongest of all the rocket weapons, and all for one simple reason.
+The Zorch Propulsor is perhaps the strongest of all the rocket weapons, and all for one simple reason. It does not do damage to the player.
 
 **Phasing Zorcher:**<br>
 empty
