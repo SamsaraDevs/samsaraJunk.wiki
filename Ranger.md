@@ -34,9 +34,6 @@ Can someone please give some data on the Mjolnir? This section is blank, and for
 **Shotgun**<br>
 Out of all the floppy clown shoes you get to kick Cyberdemons in the junk with, this would be the steel-toed pair. Dealing 24 damage per shot and almost guaranteeing a pain flash on any monster fully hit with it, it's definitely the most reliable of the starting weapons, with the magnums of the Security Officer making a close second. However, unlike the magnums, you don't get to dual-wield shotguns. It is still a desperation weapon in coop, although it can be used to deter a hunter on your tail by knocking off a quarter of his health per shot. Regardless, find better weapons as soon as possible.
 
-**Laser Cannon**<br>
-For being a berserk replacement, it sure has utility. Use it to flush out enemies around corners with the bouncing mayhem the shots can cause. Dealing a respectable 14/20 (DM/Coop) damage per shot, this might not be the best way to burn your cells, but given that you'll hardly be using them anyway, feel free to let loose. The four damage difference compared to plasma is made up for with range and bouncing. Just be sure not to hit yourself with it - that actually is a big deal.
-
 **Double Shotgun**<br>
 Don't be fooled, this is no super shotgun. Dealing, on average, 64 damage in coop and 56 in deathmatch, this is not a weapon to charge with in the slightest. Its spread makes it terrible for long range, and its low damage puts you far behind the Doomguy's super shotgun. The only thing making this a slightly useful weapon is its fast firing speed and its only using 1 shell. Where does the other shell come from? My arse.
 
