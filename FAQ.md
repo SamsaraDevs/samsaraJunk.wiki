@@ -23,7 +23,7 @@ It has been only marginally successful at the latter.
 **Q:** How long will you keep adding characters?<br>
 **A:** Probably not much longer! Each character drastically ramps up the filesize, and that it's already 33+ megs is making me grimace a little. Plus, the more characters are added, balance becomes exponentially harder to calculate.
 
-**Q:** How can you even talk about competitive balance and accurately gauge each characters' playstyle? You're a horrible Doom players!<br>
+**Q:** How can you even talk about competitive balance and accurately gauge each characters' playstyle? You're a horrible Doom player!<br>
 **A:** Thankfully, I don't need to be. Skill is thankfully not a prerequisite of critique, and even if it was we have a wonderful audience of competitive players who have been more than generous to let me sit in competitive matches and/or talk to me about the metagame.
 
 **Q:** But you don't have X in yet! It's not complete without X!<br>
