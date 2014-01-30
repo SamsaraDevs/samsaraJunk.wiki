@@ -70,4 +70,9 @@ This adds music from the heroes respective games.(read the readme for the change
 https://www.dropbox.com/s/ideosouxu6tnts6/samsara-mus.zip
 
 ***
+
+### Blasphemer Addon - a1337spy ###
+This replaces Corvus's weapons with their equivalents from blasphemer (works only with
+the zdoom at the moment).<br>
+https://www.dropbox.com/s/053lcxilt69vomi/blasphemersamsara0.1.wad
 _[Back to main page.](Home)_
