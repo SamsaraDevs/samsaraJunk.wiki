@@ -74,5 +74,7 @@ https://www.dropbox.com/s/ideosouxu6tnts6/samsara-mus.zip
 ### Blasphemer Addon - a1337spy ###
 This replaces Corvus's weapons with their equivalents from blasphemer (works only with
 the zdoom at the moment).<br>
-https://www.dropbox.com/s/053lcxilt69vomi/blasphemersamsara0.1.wad
+https://www.dropbox.com/s/3n187kqc6w14xcc/blasphemersamsara0.2.wad
+
+***
 _[Back to main page.](Home)_
