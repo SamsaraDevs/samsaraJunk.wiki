@@ -27,22 +27,22 @@ From piddly to powerful in one simple Berserk pickup, the Fist is an interesting
 Doomguy's pistol is possibly the worst starting ranged weapon out of all the heroes. Which is kind of like saying out of all the floppy clown shoes to kick a Cyberdemon in the junk with, this one has the least traction. While the first shot from it is the most accurate, the rest will begin to spread out a bit and will hamper firing at long range.
 
 **Chainsaw**<br />
-Putting out a constant stream of pain. The Chainsaw is a very good slot 1 weapon, being able to keep up a very fast rate of fire, the Chainsaw has an autotarget that may get in the way in co-op.
+Putting out a constant stream of pain. The Chainsaw is a very good slot 1 weapon, being able to keep up a very fast rate of fire, the Chainsaw has an autotarget that may get in the way in co-op. Damage is heavily increased from the effects of Berserk.
 
 **Shotgun**<br />
-The weapon that most people that have played Doom stuck to. The shotgun is one of the few things Doomguy has to an accurate weapon. Firing 7 pellets in one shot, the Shotgun has a vertical spread. Thus allowing it to be able to take out more than one monster at long range.
+The weapon that most people that have played Doom stuck to. The shotgun is one of the few things Doomguy has to an accurate weapon. Firing 7 pellets in one shot, the Shotgun has no vertical spread but instead sprays in a fan pattern, allowing it to be able to take out more than one monster at long range.
 
 **Super Shotgun**<br />
-This is the reason you play Doomguy. The Super Shotgun is a devastating weapon from back to front, and mastering its intricacies is key to mastering Doomguy. Firing 19 pellets in a _very_ random spread. The Super Shotgun is devastating at close-range while it suffers a lot at long-range.
+This is the reason you play Doomguy. The super shotgun, or "SSG", is a devastating weapon from front to back, and mastering its intricacies is key to mastering Doomguy. Firing 20 pellets in a _very_ random cone-shaped spread. The super shotgun is devastating at close-range while it suffers a lot at long-range.
 
 **Chaingun**<br />
-The Chaingun is probably the closest thing Doomguy has to a dedicated long-range weapon, firing two bullets in a very small spread. The Chaingun's first two shots are always the most accurate, then after that it will start to have said spread.
+The chaingun is probably the closest thing Doomguy has to a dedicated long-range weapon, firing two bullets at a time in a spread identical to the shotgun. The Chaingun's first two shots are always pinpoint accurate, then after that it will start to have said spread.
 
 **Rocket Launcher**<br />
-empty
+Doomguy's rocket launcher is tied with Corvus's Phoenix Rod as the fastest firing Slot V out of all the Heroes, at 20 tics per shot, excelling in spamming as many rockets downrange as possible. While the explosions aren't particularly large and the rockets travel slowly, rockets can be fired fast enough that anything surviving can be swiftly hit with another. Its rocket-jumping ability is an important cornerstone of modern Doom, and is only rivalled in this ability by Ranger.
 
 **Plasma Rifle**<br />
-empty
+Far surpassing any other Slot VI in damage over range, the plasma rifle fires a stream of small blue orbs of plasma, each able to deal enough damage to gib a zombieman. The sheer rate of fire of the weapon means it can do more than triple the amount of damage the chaingun can do, and has no random spread whatsoever. Its sole downside is that a stream of bright blue flying plasma is definitely noticeable by alert players and can be dodged past short range.
 
 **BFG9000**<br />
 The one. The only, the BFG 9000 is a weapon that has the highest damage output in all of Samsara.
