@@ -9,6 +9,7 @@ Basically what we're saying is that we're giant cvar whores.
 **samsara\_nocustomgravity**: Similar story with SO's and Ranger's lower gravity. Set to 1 to un-floatify them.<br />
 **samsara\_jumpmod**: Hexen should have this value set to 9 (it needs it), and Strife should have it set to -8 (otherwise maps can be broken via jumping). Everything else should have it at 0. Or maybe you could go 100 and sv\_gravity 100 to go full retard.<br />
 **samsara\_permault**: Determines whether slot 7 pickups respect sv\_weaponstay or not.<br />
+**samsara\_permaquad**: If set to 1, Ranger's Quad Damage inventory item will persist and recharge for multiple uses.<br />
 **samsara\_lmsult**: Determines whether you get your slot 7 in LMS.<br />
 **samsara\_lmslife**: Changes how much health and armor you spawn with in LMS. Setting it to 0 gives you 100 health only. 1 gives 100 health and 100 armor, 2 gives 200 health and armor, and so on, up to 5.<br />
 **samsara\_lmsrules**: Determines whether or not LMS rules (all weapons/ammo, increased health armor, etc) are used in non-LMS play.<br />
@@ -24,6 +25,7 @@ Basically what we're saying is that we're giant cvar whores.
 **samsara\_noult**: If set to 1, slot 7 weapons will not spawn.<br />
 **samsara\_nounique**: If set to 1, unique items will not spawn.<br />
 **samsara\_noinvuln**: If set to 1, invulnerability powerups will not spawn.<br />
+**samsara\_dukesoundboard**: If set to 1, Duke is given inventory items corresponding to his different taunt types. Go crazy.<br />
 **samsara\_superturboturkeypuncher3000**: Causes chickens to rain endlessly from the sky. If set to 1, aggressive chickens will spawn. If set to 2, cowardly ones will spawn. If set to 3, friendly ones will spawn. Defaults to 0.<br />
 **samsara\_superturboturkeylimit**: Determines the amount of chicken kills a player needs to win. Defaults to 0 (which is unlimited).<br />
 **samsara\_superturboturkeyfrequency**: Determines the chicken spawn rate in tics. Defaults to 35 (35 tics being one second).<br />
@@ -63,10 +65,14 @@ Basically what we're saying is that we're giant cvar whores.
 #Clientside
 
 **samsara\_cl\_printpickup**: In case you liked the old behaviour, setting this 1 causes pickup messages to be Print'd, rather than Log'd.<br />
+**samsara\_cl\_moremessages**: If set to 1, weapon slot and unique pickups will have additional messages. Watch as you never turn this off again.<br />
 **samsara\_cl\_noadditivepickups**: If set to 1, item pickups will not use additive translucency, primarily so bloom users are able to see them more easily.<br />
 **samsara\_cl\_expparticles**: Controls how many particles Ranger's exposives spew out. 0 means "use default". Use a negative number to disable them altogether.<br />
 **samsara\_cl\_norecoil**: Controls whether Ranger's weapons recoil.<br />
 **samsara\_cl\_sinerecoil**: Controls whether Ranger's downward recoil movement uses a sine wave, rather than a parabola.<br />
 **samsara\_cl\_weaponhud**: Controls whether the weapon bar at the top of your screen appears. Defaults to 1.<br />
 **samsara\_cl\_vanilladoom**: If set to 1, disables the smoother weapon animations for Doomguy.<br />
+**samsara\_cl\_ballgag**: If set to 1, prevents Duke's taunts from playing. Enjoy the silence.<br />
 **samsara\_cl\_wolfmove**: If set to 1, enables classic movement on B.J. and any addon characters that use his movement style.<br />
+**samsara\_cl\_bloodyhell**: A variety of blood effects to suit your preference. Set to -1 for happyfun sparkles mode, 0 for default blood, 1 for Nashgore mode, 2 for BlÖöDÿ BrÜtÄl mode.<br />
+**samsara\_cl\_bloodypersistent**: If set to 1, gore spawned from bloodyhell will not fade out.<br />
