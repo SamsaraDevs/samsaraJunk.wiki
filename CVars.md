@@ -66,6 +66,7 @@ Basically what we're saying is that we're giant cvar whores.
 
 **samsara\_cl\_printpickup**: In case you liked the old behaviour, setting this 1 causes pickup messages to be Print'd, rather than Log'd.<br />
 **samsara\_cl\_moremessages**: If set to 1, weapon slot and unique pickups will have additional messages. Watch as you never turn this off again.<br />
+**samsara\_cl\_pickupmode**: Customizes the appearance of the weapon/unique slot pickups. If at 0, pickups will appear as skulls with an octagonal border, and numbered by slot. If at 1, the skulls inside the border are replaced with weapon/item sprites respective to the current class. If at 2, pickups will appear as they did in their respective games. (Note: In spectator mode, weapons/uniques will always appear as set to 0)<br />
 **samsara\_cl\_noadditivepickups**: If set to 1, item pickups will not use additive translucency, primarily so bloom users are able to see them more easily.<br />
 **samsara\_cl\_expparticles**: Controls how many particles Ranger's exposives spew out. 0 means "use default". Use a negative number to disable them altogether.<br />
 **samsara\_cl\_norecoil**: Controls whether Ranger's weapons recoil.<br />
