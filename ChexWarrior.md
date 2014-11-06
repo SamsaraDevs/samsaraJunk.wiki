@@ -23,7 +23,7 @@ Chex Warrior is the Defense of the Heroes, and because his benefits are all pass
 The Bootspoon is a terrible melee weapon. Functionally, it's an exact clone of Doomguy's fist, but without the capability of going Berserk. Add onto this all the pistol weapons in Samsara have infinite ammo, and there is no logical reason to ever use the Bootspoon seriously. Now, if a player is going for a non-serious run, then it's quite possible that several different avenues of utility could open themselves up, if only for the novelty of charging into battle with a laser-accentuated spoon.
 
 **Mini-Zorcher:**<br>
-Use it like you would use a 1:1 clone of Doomguy's Pistol, because that's what it is. Firing single shots at a time results in perfect accuracy to pick off those early game mooks until you find something better.
+Use it like you would use a 1:1 clone of Doomguy's Pistol, because that's what it is. Firing single shots at a time results in perfect accuracy to pick off those early game mooks until you find something better, because you'll need to.
 
 **Super Bootspork:**<br>
 Identical to Doom's Chainsaw, a good upgrade from the Bootspoon (which isn't saying much). Unfortunately, it cannot gain effects from Unique pickups like the Chainsaw can, but at the very least, it's a strong weapon against high-painchance monsters at the low, low ammo cost of nothing.
