@@ -26,7 +26,7 @@ The Bootspoon is a terrible melee weapon. Functionally, it's an exact clone of D
 Use it like you would use a 1:1 clone of Doomguy's Pistol, because that's what it is. Firing single shots at a time results in perfect accuracy to pick off those early game mooks until you find something better.
 
 **Super Bootspork:**<br>
-Identical to Doom's Chainsaw, a good upgrade from the Bootspoon. Unfortunately, it cannot gain effects from Unique pickups like the Chainsaw can.
+Identical to Doom's Chainsaw, a good upgrade from the Bootspoon (which isn't saying much). Unfortunately, it cannot gain effects from Unique pickups like the Chainsaw can, but at the very least, it's a strong weapon against high-painchance monsters at the low, low ammo cost of nothing.
 
 **Large Zorcher:**<br>
 The Large Zorcher is the all-around weapon for Chex Warrior. It does some nice damage for its firing speed, it comes out quickly, and is quite accurate. It works similarly to Doomguy's shotgun, except faster and more accurate, and these tweaks make it far more useful to him. In situations where you don't know what you'll be facing, it's useful to have the Large Zorcher out to gauge a crowd, and then swap to a weapon more appropriate afterwards.
