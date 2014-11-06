@@ -23,28 +23,32 @@ Chex Warrior is the Defense of the Heroes, and because his benefits are all pass
 The Bootspoon is a terrible melee weapon. Functionally, it's an exact clone of Doomguy's fist, but without the capability of going Berserk. Add onto this all the pistol weapons in Samsara have infinite ammo, and there is no logical reason to ever use the Bootspoon seriously. Now, if a player is going for a non-serious run, then it's quite possible that several different avenues of utility could open themselves up, if only for the novelty of charging into battle with a laser-accentuated spoon.
 
 **Mini-Zorcher:**<br>
-empty
+Use it like you would use a 1:1 clone of Doomguy's Pistol, because that's what it is. Firing single shots at a time results in perfect accuracy to pick off those early game mooks until you find something better.
 
 **Super Bootspork:**<br>
-empty
+Identical to Doom's Chainsaw, a good upgrade from the Bootspoon. Unfortunately, it cannot gain effects from Unique pickups like the Chainsaw can.
 
 **Large Zorcher:**<br>
 The Large Zorcher is the all-around weapon for Chex Warrior. It does some nice damage for its firing speed, it comes out quickly, and is quite accurate. It works similarly to Doomguy's shotgun, except faster and more accurate, and these tweaks make it far more useful to him. In situations where you don't know what you'll be facing, it's useful to have the Large Zorcher out to gauge a crowd, and then swap to a weapon more appropriate afterwards.
 
 **Super Large Zorcher:**<br>
-For long-range encounters, the Super Large Zorcher is a wonderful weapon to have at the ready. It fires four large zorch blasts
+For long-range encounters, the Super Large Zorcher is a wonderful weapon to have at the ready. It fires four large, very high-velocity bolts that each burst into a disc of 8 ripping particles, making it well-suited to blasting crowds of mooks at any distance and putting the hurt on single large ones. Its downside is the very low fire rate, and the fact that it chews 4 ammo for a shot that only does a tad more damage than Doomguy's SSG. Because of this, it can quickly eat your whole supply: it's best saved for when its strengths outshine its weaknesses.
 
 **Rapid Zorcher:**<br>
-When it comes to mid-range suppression, the Phasing Zorcher does a better job. When it comes to long range power, the Super Large Zorcher also does a better job. The Rapid Zorcher, however, is a nice compromise between the two, capable of going from long range to medium range easily depending upon whether it's tapped or held.
+When it comes to mid-range suppression, the Phasing Zorcher does a better job. When it comes to long range power, the Super Large Zorcher also does a better job. The Rapid Zorcher, however, is a nice compromise between the two, capable of going from long range to medium range easily depending upon whether it's tapped or held. Damage is identical to Doomguy's Chaingun, and is a good tool to use in order to preserve Ammo 2 for the LZ and SLZ.
 
 **Zorch Propulsor:**<br>
-The Zorch Propulsor is perhaps the strongest of all the rocket weapons, and all for one simple reason. It does not do damage to the player.
+The Zorch Propulsor is perhaps the strongest of all the rocket weapons, and all for one simple reason. It does not do damage to the player. The rockets themselves do identical damage and fly at identical speeds to Doomguy's Rocket Launcher, but in exchange for the immunity to self-damage fires 30% slower. Because the Super Large Zorcher fires quite slowly, this makes the Zorch Propulsor is a very suitable substitute when used like you would use a Super Shotgun. It excels when fighting up close and when surrounded, against both single tough monsters and hordes of weaker ones. In fact, it surpasses the Super Shotgun in this regard, but this is offset by its more limited ammo.
 
 **Phasing Zorcher:**<br>
-empty
+Essentially a brighter, louder, weaker Plasma Rifle, it nontheless comes in handy for suppression purposes and puts serious hurt on anything hit by its constant stream of projectiles. Compared to the Plasma Rifle, having ~30% less damage on average puts a damper on its usefulness, but remains Chex Warrior's hardest hitting weapon aside from his Zorch Propulsor and LAZ Device.
 
 **LAZ Device:**<br>
-The Large Area Zorcher Device is, in effect, a clone of the BFG. Well, not so much "in effect", it actually is an exact and direct clone of the BFG9000.
+The LAZ Device, by default, is a hybrid defensive/offensive/area denial weapon. When the trigger is pulled, it takes a moment to create a large ball of zorch energy. If the trigger is held, the device will hold this ball in front of it as a shield, able to block incoming fire. Use this shield to safely move to a spot where the next step will deal the most damage. When the trigger is released, the device will launch the ball straight forwards and, on impact, creates a very, very large explosion that can clear out a ton of baddies. If that's not enough, the explosion opens a large portal that deals very high continuous damage over a wide area until it closes, completely denying the area for several seconds.
+
+It should be noted that while the LAZ shield will block almost anything thrown at it, it can be pierced by ripping attacks (like Doomguy's rails and Blazko's rockets) and large explosions.
+
+That all changes if the CVar samsara_classiclaz is true, though. If it is, the Large Area Zorcher Device becomes, in effect, a clone of the BFG. Well, not so much "in effect", it actually is an exact and direct clone of the BFG9000.
 
 ##Trivia
 
