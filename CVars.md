@@ -31,6 +31,7 @@ Basically what we're saying is that we're giant cvar whores.
 **samsara\_superturboturkeyfrequency**: Determines the chicken spawn rate in tics. Defaults to 35 (35 tics being one second).<br />
 **samsara\_classiclaz**: If set to 1, the LAZ Device will have its BFG9000-like function.<br />
 **samsara\_allcanrj**: If set to 1, Chex/BJ/Parias will be able to rocketjump.<br />
+**samsara\_pistolammo**: All classes' starting weapons consume ammunition.  Keep in mind that Ranger's will use Shell ammo instead of Clip ammo.<br />
 **samsara\_ban[class]**: Prevents a class from being playable. [class] can be: doomguy, chex, corvus, bj, parias, duke, so, and ranger.<br />
 **samsara\_[class]damage**: Adjusts a class's damage multiplier. Can go from -10 to 30.<br />
 **samsara\_[class]defense**: Adjusts a class's defense multiplier. Can go from -10 to 20.<br />
